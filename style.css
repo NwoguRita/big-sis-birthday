@@ -1,0 +1,1325 @@
+/* Our colour palette */
+
+:root {
+    --burgundy: #6B1E3D;
+    --champagne: #D6B878;
+    --cream: #FAF5ED;
+    --brown: #3B2925;
+}
+
+
+/* General styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--cream);
+    color: var(--brown);
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Playfair Display", serif;
+}
+
+/* Opening Screen */
+
+.opening-screen {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background-color: var(--cream);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 9999;
+
+    overflow: hidden;
+}
+
+
+/* Main content */
+
+.opening-content {
+    max-width: 700px;
+    padding: 40px;
+
+    position: relative;
+    z-index: 2;
+
+    animation: fadeIn 1.5s ease;
+}
+
+
+/* Small introduction */
+
+.small-text {
+    color: var(--burgundy);
+
+    font-size: 1rem;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+
+/* Decorative gold line */
+
+.gold-line {
+    width: 70px;
+    height: 2px;
+
+    background-color: var(--champagne);
+
+    margin: 0 auto 25px;
+}
+
+
+/* Main heading */
+
+h1 {
+    color: var(--burgundy);
+
+    font-size: 4rem;
+
+    margin-bottom: 5px;
+
+    letter-spacing: 1px;
+}
+
+
+/* Heart */
+
+.heart {
+    color: var(--champagne);
+
+    font-size: 2rem;
+
+    margin-bottom: 15px;
+
+    animation: heartbeat 2s infinite;
+}
+
+
+/* Intro text */
+
+.intro-text {
+    font-size: 1.2rem;
+
+    margin-bottom: 35px;
+
+    color: var(--brown);
+}
+
+
+/* Button */
+
+button {
+    background-color: var(--burgundy);
+
+    color: var(--cream);
+
+    border: 2px solid var(--champagne);
+
+    padding: 15px 32px;
+
+    border-radius: 30px;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    box-shadow: 0 8px 20px rgba(107, 30, 61, 0.15);
+}
+
+
+button:hover {
+    background-color: var(--champagne);
+
+    color: var(--brown);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 25px rgba(107, 30, 61, 0.2);
+}
+
+
+/* Decorative symbols */
+
+.decor {
+    position: absolute;
+
+    color: var(--champagne);
+
+    font-size: 2rem;
+
+    opacity: 0.7;
+
+    animation: float 4s ease-in-out infinite;
+}
+
+
+.decor-one {
+    top: 20%;
+
+    left: 15%;
+}
+
+
+.decor-two {
+    top: 30%;
+
+    right: 15%;
+
+    animation-delay: 1s;
+}
+
+
+.decor-three {
+    bottom: 20%;
+
+    left: 20%;
+
+    animation-delay: 2s;
+}
+
+
+/* Animations */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+}
+
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+}
+
+/* =================================
+   CONFETTI
+   ================================= */
+
+.confetti {
+    position: fixed;
+    top: -20px;
+
+    width: 10px;
+    height: 10px;
+
+    z-index: 9999;
+    pointer-events: none;
+
+    animation-name: confettiFall;
+    animation-timing-function: linear;
+    animation-iteration-count: 1;
+}
+
+@keyframes confettiFall {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+    }
+
+}
+
+
+/* Birthday Reveal */
+
+.birthday-section {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    background-color: var(--burgundy);
+
+    color: var(--cream);
+
+    padding: 120px 8%;
+
+    overflow: hidden;
+}
+
+
+
+
+    /* Birthday Reveal */
+
+.birthday-section {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    background-color: var(--burgundy);
+
+    color: var(--cream);
+
+    padding: 120px 8%;
+
+    overflow: hidden;
+}
+
+
+.birthday-content {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 80px;
+
+    align-items: center;
+}
+
+
+/* Text */
+
+.birthday-text {
+    max-width: 520px;
+}
+
+
+.birthday-small-text {
+    color: var(--champagne);
+
+    font-size: 0.9rem;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+}
+
+
+.birthday-text .gold-line {
+    margin: 0 0 30px;
+
+    width: 60px;
+}
+
+
+.birthday-text h2 {
+    color: var(--cream);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(3rem, 5vw, 5rem);
+
+    line-height: 1.05;
+
+    font-weight: 600;
+
+    margin-bottom: 30px;
+}
+
+
+.birthday-text h2 span {
+    color: var(--champagne);
+
+    display: block;
+}
+
+
+.birthday-message {
+    color: var(--cream);
+
+    font-size: 1rem;
+
+    line-height: 1.9;
+
+    margin-bottom: 20px;
+
+    max-width: 480px;
+}
+
+
+.birthday-note {
+    color: var(--champagne);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 1.2rem;
+
+    font-style: italic;
+}
+
+
+/* Image */
+
+.birthday-image {
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.image-frame {
+    width: 380px;
+    height: 480px;
+
+    padding: 10px;
+
+    background-color: var(--champagne);
+
+    position: relative;
+
+    z-index: 2;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.25);
+
+    animation: photoReveal 1.2s ease;
+}
+
+
+.image-frame img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 20%;
+
+    display: block;
+}
+
+
+/* Decorative number */
+
+.image-decoration {
+    position: absolute;
+
+    bottom: -25px;
+    right: 25px;
+
+    color: var(--champagne);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 5rem;
+
+    font-weight: 600;
+
+    opacity: 0.25;
+
+    z-index: 1;
+}
+
+
+/* Photo animation */
+
+@keyframes photoReveal {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(30px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+/* Hero Photo */
+
+.hero-photo-container {
+    width: 280px;
+    height: 350px;
+
+    border: 4px solid var(--champagne);
+
+    padding: 8px;
+
+    background-color: var(--cream);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+    animation: photoReveal 1.2s ease;
+}
+
+
+.hero-photo {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+.birthday-message {
+    color: var(--cream);
+
+    font-size: 1.2rem;
+
+    margin-top: 25px;
+}
+
+
+/* Photo animation */
+
+@keyframes photoReveal {
+
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+/* Navigation */
+
+.navbar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    display: none;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 6%;
+
+    background-color: rgba(250, 245, 237, 0.92);
+
+    backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid rgba(214, 184, 120, 0.4);
+
+    z-index: 1000;
+}
+
+
+/* Logo */
+
+.logo {
+    text-decoration: none;
+
+    color: var(--burgundy);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 1.4rem;
+
+    font-weight: 600;
+}
+
+
+/* Navigation links */
+
+.nav-links {
+    display: flex;
+
+    gap: 30px;
+}
+
+
+.nav-links a {
+    text-decoration: none;
+
+    color: var(--brown);
+
+    font-size: 0.85rem;
+
+    font-weight: 500;
+
+    transition: 0.3s ease;
+}
+
+
+.nav-links a:hover {
+    color: var(--burgundy);
+}
+
+
+/* Memories Section */
+
+.memories-section {
+    min-height: 100vh;
+
+    background-color: var(--cream);
+
+    padding: 120px 8%;
+}
+
+
+.section-heading {
+    max-width: 700px;
+
+    margin: 0 auto 70px;
+
+    text-align: center;
+}
+
+
+.section-number {
+    color: var(--burgundy);
+
+    font-size: 0.8rem;
+
+    letter-spacing: 3px;
+
+    font-weight: 600;
+
+    margin-bottom: 20px;
+}
+
+
+.section-heading h2 {
+    color: var(--burgundy);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+
+    line-height: 1.1;
+
+    margin-bottom: 25px;
+}
+
+
+.section-heading h2 span {
+    color: var(--champagne);
+
+    display: block;
+}
+
+
+.section-intro {
+    color: var(--brown);
+
+    max-width: 550px;
+
+    margin: 0 auto;
+
+    line-height: 1.8;
+
+    font-size: 1rem;
+}
+
+
+/* Memory Grid */
+
+.memory-grid {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+
+.memory-item {
+    height: 350px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    background-color: var(--burgundy);
+}
+
+
+.memory-item img,
+.memory-item video {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.6s ease;
+}
+
+
+.memory-item:hover img,
+.memory-item:hover video {
+    transform: scale(1.05);
+}
+
+
+/* Large image */
+
+.memory-large {
+    grid-row: span 2;
+
+    height: 725px;
+}
+
+
+/* Family image */
+
+.family-photo {
+    grid-column: span 2;
+
+    height: 400px;
+}
+
+
+/* Video */
+
+.memory-video {
+    background-color: var(--brown);
+}
+
+/* Words From Your People */
+
+.words-section {
+    min-height: 100vh;
+
+    background-color: var(--burgundy);
+
+    padding: 120px 8%;
+}
+
+
+.words-section .section-heading {
+    margin-bottom: 70px;
+}
+
+
+.words-section .section-number {
+    color: var(--champagne);
+}
+
+
+.words-section .section-heading h2 {
+    color: var(--cream);
+}
+
+
+.words-section .section-heading h2 span {
+    color: var(--champagne);
+}
+
+
+.words-section .section-intro {
+    color: var(--cream);
+
+    opacity: 0.85;
+}
+
+
+/* Messages */
+
+.messages-grid {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* Individual card */
+
+.message-card {
+    background-color: var(--cream);
+
+    padding: 40px 30px;
+
+    min-height: 300px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    text-align: center;
+
+    position: relative;
+
+    border: 1px solid var(--champagne);
+
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+
+/* Hover */
+
+.message-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Little decoration */
+
+.message-icon {
+    color: var(--champagne);
+
+    font-size: 1.5rem;
+
+    margin-bottom: 20px;
+}
+
+
+/* Message */
+
+.message-text {
+    color: var(--brown);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 1.05rem;
+
+    line-height: 1.8;
+
+    font-style: italic;
+
+    margin-bottom: 25px;
+}
+
+
+/* Person's name */
+
+.message-author {
+    color: var(--burgundy);
+
+    font-size: 0.8rem;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+/* Prayer Section */
+
+.prayer-section {
+    min-height: 100vh;
+
+    background-color: var(--cream);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 120px 8%;
+
+    text-align: center;
+}
+
+
+.prayer-content {
+    max-width: 750px;
+
+    margin: 0 auto;
+}
+
+
+.prayer-section .section-number {
+    color: var(--burgundy);
+
+    margin-bottom: 25px;
+}
+
+
+.prayer-line {
+    width: 60px;
+    height: 2px;
+
+    background-color: var(--champagne);
+
+    margin: 0 auto 30px;
+}
+
+
+.prayer-section h2 {
+    color: var(--burgundy);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(3rem, 5vw, 4.5rem);
+
+    margin-bottom: 40px;
+}
+
+
+.prayer-text {
+    color: var(--brown);
+
+    font-size: 1.05rem;
+
+    line-height: 2;
+
+    max-width: 650px;
+
+    margin: 0 auto;
+}
+
+
+.prayer-ending {
+    color: var(--burgundy);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 1.5rem;
+
+    font-style: italic;
+
+    margin-top: 40px;
+}
+
+/* ============================= */
+/* Footer */
+/* ============================= */
+
+.site-footer {
+    background-color: var(--brown);
+
+    color: var(--cream);
+
+    padding: 80px 8% 25px;
+}
+
+
+/* Main footer */
+
+.footer-content {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 50px;
+
+    padding-bottom: 50px;
+
+    border-bottom: 1px solid rgba(214, 184, 120, 0.35);
+}
+
+
+/* Brand */
+
+.footer-brand h2 {
+    color: var(--champagne);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 2rem;
+
+    margin-bottom: 12px;
+}
+
+
+.footer-brand p {
+    color: var(--cream);
+
+    opacity: 0.75;
+
+    font-size: 0.9rem;
+
+    line-height: 1.7;
+}
+
+
+/* Footer links */
+
+.footer-links {
+    display: flex;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+}
+
+
+.footer-links a {
+    color: var(--cream);
+
+    text-decoration: none;
+
+    font-size: 0.8rem;
+
+    transition: color 0.3s ease;
+}
+
+
+.footer-links a:hover {
+    color: var(--champagne);
+}
+
+
+/* Bottom */
+
+.footer-bottom {
+    max-width: 1100px;
+
+    margin: 25px auto 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    color: var(--cream);
+
+    opacity: 0.6;
+
+    font-size: 0.75rem;
+}
+
+.menu-toggle {
+    display: none !important;
+}
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+   ================================= */
+
+   @media (max-width: 768px) {
+
+    .menu-toggle{
+        display: block;
+    }
+
+
+
+    /* Mobile Navigation */
+
+.navbar {
+    position: fixed;
+    padding: 14px 6%;
+}
+
+
+
+.nav-links {
+    display: none;
+
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+
+    background-color: rgba(250, 245, 237, 0.98);
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 0;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid rgba(214, 184, 120, 0.4);
+}
+
+.nav-links.active {
+    display: flex;
+}
+
+.nav-links a {
+    width: 100%;
+
+    text-align: center;
+
+    padding: 12px;
+
+    font-size: 0.85rem;
+}
+
+    /* Hamburger */
+
+    .menu-toggle {
+        display: none;
+    
+        background: none;
+        border: none;
+    
+        color: var(--burgundy);
+    
+        font-size: 1.8rem;
+    
+        padding: 5px;
+    
+        box-shadow: none;
+    }
+
+    /* Navbar */
+
+    .navbar {
+        padding: 14px 5%;
+    }
+
+    .logo {
+        font-size: 1rem;
+    }
+
+
+
+    /* Opening Screen */
+
+    .opening-content {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .small-text {
+        font-size: 0.8rem;
+        letter-spacing: 1.5px;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+    }
+
+    .intro-text {
+        font-size: 1rem;
+    }
+
+    button {
+        padding: 13px 25px;
+        font-size: 0.9rem;
+    }
+
+
+    /* Birthday Section */
+
+    .birthday-section {
+        padding: 100px 6% 70px;
+    }
+
+    .birthday-content {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        text-align: center;
+    }
+
+    .birthday-text {
+        max-width: 100%;
+    }
+
+    .birthday-text .gold-line {
+        margin: 0 auto 25px;
+    }
+
+    .birthday-text h2 {
+        font-size: 2.8rem;
+    }
+
+    .birthday-message {
+        font-size: 1rem;
+        max-width: 100%;
+    }
+
+    .birthday-image {
+        order: 2;
+    }
+
+    .image-frame {
+        width: 280px;
+        height: 360px;
+    }
+
+
+    /* Memories */
+
+    .memories-section {
+        padding: 90px 6%;
+    }
+
+    .section-heading {
+        margin-bottom: 45px;
+    }
+
+    .section-heading h2 {
+        font-size: 2.7rem;
+    }
+
+    .section-intro {
+        font-size: 0.9rem;
+    }
+
+    .memory-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .memory-item,
+    .memory-large,
+    .family-photo {
+        grid-column: auto;
+        grid-row: auto;
+        height: 320px;
+    }
+
+    .family-photo {
+        height: 300px;
+    }
+
+
+    /* Words From Your People */
+
+    .words-section {
+        padding: 90px 6%;
+    }
+
+    .messages-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .message-card {
+        min-height: 280px;
+        padding: 35px 25px;
+    }
+
+
+    /* Prayer */
+
+    .prayer-section {
+        min-height: auto;
+        padding: 90px 7%;
+    }
+
+    .prayer-section h2 {
+        font-size: 2.8rem;
+        margin-bottom: 30px;
+    }
+
+    .prayer-text {
+        font-size: 0.95rem;
+        line-height: 1.9;
+    }
+
+
+    /* Footer */
+
+    .site-footer {
+        padding: 60px 6% 25px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .footer-brand h2 {
+        font-size: 1.8rem;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+    .footer-links a {
+        font-size: 0.75rem;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block !important;
+    }
+}
+
